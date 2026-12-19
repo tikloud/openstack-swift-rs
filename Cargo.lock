@@ -905,7 +905,7 @@ dependencies = [
 
 [[package]]
 name = "openstack-swift"
-version = "2026.2.0"
+version = "2.38.3"
 dependencies = [
  "chrono",
  "openstack-core",

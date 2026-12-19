@@ -23,13 +23,13 @@ token handling, service-catalog endpoint discovery and OpenStack error details.
 
 ## Dependency
 
-This release targets OpenStack **2026.2 (Hibiscus)**: crate version `2026.2.0`, tag `v2026.2.0`.
+This release targets OpenStack **2026.2 (Hibiscus)** and mirrors the upstream **swift** service version `2.38.3`: crate version `2.38.3`, tag `v2.38.3`.
 
 This crate is distributed through GitHub tags, not crates.io:
 
 ```toml
 [dependencies]
-openstack-swift = { git = "https://github.com/tikloud/openstack-swift-rs", tag = "v2026.2.0" }
+openstack-swift = { git = "https://github.com/tikloud/openstack-swift-rs", tag = "v2.38.3" }
 openstack-core = { git = "https://github.com/tikloud/openstack-rust", tag = "v2026.2.0" }
 ```
 

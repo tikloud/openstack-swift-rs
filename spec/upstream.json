@@ -8,5 +8,6 @@
   "sha256": "c7e53e857fdd862b587f14a45679edd8ac4d5d0ba4c27dc649ae83b18f25f4f3",
   "spec_version": "1.0",
   "title": "Object store API",
-  "openstack_release": "2026.2"
+  "openstack_release": "2026.2",
+  "openstack_service_version": "2.38.3"
 }

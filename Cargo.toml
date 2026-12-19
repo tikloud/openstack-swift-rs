@@ -1,6 +1,6 @@
 [package]
 name = "openstack-swift"
-version = "2026.2.0"
+version = "2.38.3"
 edition = "2021"
 license = "Apache-2.0"
 description = "Rust client for the OpenStack Object Storage (Swift) API"
@@ -11,6 +11,7 @@ categories = ["api-bindings"]
 
 [package.metadata.openstack]
 release = "2026.2"
+upstream_version = "2.38.3"
 
 [dependencies]
 openstack-core = { git = "https://github.com/tikloud/openstack-rust", tag = "v2026.2.0" }
