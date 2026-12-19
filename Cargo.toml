@@ -1,0 +1,29 @@
+[package]
+name = "openstack-swift"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Rust client for the OpenStack Object Storage (Swift) API"
+repository = "https://github.com/tikloud/openstack-swift-rs"
+readme = "README.md"
+keywords = ["openstack", "swift", "sdk", "api"]
+categories = ["api-bindings"]
+
+[dependencies]
+openstack-core = { git = "https://github.com/tikloud/openstack-rust", tag = "v0.1.0" }
+
+serde = { version = "1.0", features = ["derive"] }
+serde_with = { version = "3.8", default-features = false, features = ["base64", "std", "macros"] }
+serde_json = "1.0"
+serde_repr = "0.1"
+url = "2.5"
+uuid = { version = "1.8", features = ["serde", "v4"] }
+chrono = { version = "0.4", features = ["serde"] }
+percent-encoding = "2.3"
+tokio = { version = "1", features = ["fs"] }
+tokio-util = { version = "0.7", features = ["codec"] }
+reqwest = { version = "0.13", default-features = false, features = ["json", "multipart", "query", "form", "rustls", "stream"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+

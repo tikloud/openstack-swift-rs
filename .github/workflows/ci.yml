@@ -1,0 +1,16 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    uses: tikloud/openstack-rust/.github/workflows/service-ci.yml@819fb3a93c7b223f6706922d21478369144ad71d
+    with:
+      toolkit-ref: 819fb3a93c7b223f6706922d21478369144ad71d
+      service: swift
